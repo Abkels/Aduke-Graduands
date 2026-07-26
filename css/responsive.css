@@ -1,0 +1,165 @@
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+/* Tablets */
+@media (max-width:991px){
+
+.navbar{
+    padding:15px 5%;
+}
+
+.nav-links{
+    position:fixed;
+    top:80px;
+    right:-100%;
+    width:260px;
+    height:100vh;
+    background:#4b2e83;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    transition:.4s;
+    padding-top:40px;
+}
+
+.nav-links.show{
+    right:0;
+}
+
+.nav-links li{
+    margin:20px 0;
+}
+
+.menu-btn{
+    display:block;
+    color:#fff;
+    font-size:30px;
+    cursor:pointer;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero h2{
+    font-size:24px;
+}
+
+.hero p{
+    width:95%;
+}
+
+.stats{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.gallery{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    margin-bottom:30px;
+}
+
+.principal-card{
+    padding:40px 25px;
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+.logo h2{
+    font-size:22px;
+}
+
+.hero{
+    padding:0 20px;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero h2{
+    font-size:20px;
+}
+
+.hero h3{
+    font-size:20px;
+}
+
+.hero p{
+    font-size:15px;
+}
+
+.about h2,
+.graduates h2,
+#gallery h2,
+#contact h2{
+    font-size:30px;
+}
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+.gallery{
+    grid-template-columns:1fr;
+}
+
+.btn{
+    padding:14px 30px;
+}
+
+.stat h1{
+    font-size:42px;
+}
+
+.principal-card{
+    border-radius:15px;
+}
+
+input,
+textarea,
+button{
+    font-size:16px;
+}
+
+footer{
+    font-size:14px;
+}
+
+}
+
+/* Large Screens */
+
+@media (min-width:1400px){
+
+.hero h1{
+    font-size:80px;
+}
+
+.hero h2{
+    font-size:42px;
+}
+
+.hero p{
+    width:60%;
+}
+
+.container{
+    max-width:1400px;
+    margin:auto;
+}
+
+}
